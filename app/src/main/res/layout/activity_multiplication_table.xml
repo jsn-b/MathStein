@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📋 Multiplication Tables"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FF6B35"
+            android:layout_marginBottom="30dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Table of: "
+                android:textSize="18sp"
+                android:textColor="#2C3E50" />
+
+            <EditText
+                android:id="@+id/tableInput"
+                android:layout_width="80dp"
+                android:layout_height="50dp"
+                android:inputType="number"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:background="@drawable/edittext_style"
+                android:hint="12"
+                android:layout_marginStart="10dp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/generateBtn"
+            android:layout_width="200dp"
+            android:layout_height="50dp"
+            android:text="Generate Table"
+            android:textSize="16sp"
+            android:background="@drawable/button_style"
+            android:textColor="@color/white"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tableDisplay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textColor="#2C3E50"
+            android:fontFamily="monospace"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/testBtn"
+            android:layout_width="200dp"
+            android:layout_height="50dp"
+            android:text="🎯 Test Me!"
+            android:textSize="16sp"
+            android:background="@drawable/button_style"
+            android:textColor="@color/white"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Test Mode Views -->
+        <TextView
+            android:id="@+id/statsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="#666"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/questionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/answerInput"
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:inputType="number"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:background="@drawable/edittext_style"
+            android:hint="?"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/submitBtn"
+            android:layout_width="150dp"
+            android:layout_height="50dp"
+            android:text="Submit"
+            android:textSize="16sp"
+            android:background="@drawable/button_style"
+            android:textColor="@color/white"
+            android:visibility="gone"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/backToTableBtn"
+            android:layout_width="150dp"
+            android:layout_height="50dp"
+            android:text="Back to Table"
+            android:textSize="14sp"
+            android:background="@drawable/button_secondary_style"
+            android:textColor="@color/white"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/parentOverrideBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="∞∞∞"
+            android:textSize="12sp"
+            android:textColor="#CCC"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="10dp" />
+
+    </LinearLayout>
+</ScrollView>
